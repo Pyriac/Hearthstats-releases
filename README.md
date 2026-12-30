@@ -16,20 +16,35 @@ statistiques par carte et par héros, et affiche les informations utiles directe
 
 ## 📥 Téléchargement
 
-➡️ **[Télécharger la dernière version](../../releases/latest)** : prends le fichier
-`Hearthstats-Setup-<version>.exe` dans la section *Assets*, puis lance-le.
+➡️ **[Télécharger la dernière version](../../releases/latest)**, dans la section *Assets* :
 
-### Premier lancement : avertissement Windows
+- **Windows** : `Hearthstats-Setup-<version>.exe`, puis lance-le.
+- **Linux** : `Hearthstats.AppImage`, **à partir de la version 0.9.0** (voir plus bas).
+
+### Windows : avertissement au premier lancement
 L'application n'est pas signée par un certificat payant. Windows peut donc afficher
 **« Windows a protégé votre ordinateur »** :
 
 1. Clique sur **Informations complémentaires**.
 2. Puis sur **Exécuter quand même**.
 
+### Linux : version en test
+La version Linux arrive avec la 0.9.0. Elle est toute récente : l'historique et les statistiques d'abord, les blocs
+affichés sur le jeu **ne sont pas encore au point**.
+
+1. Range `Hearthstats.AppImage` dans un dossier à toi : l'app s'y mettra à jour toute seule.
+2. Rends le fichier exécutable : clic droit, *Propriétés*, *Autoriser l'exécution*, ou `chmod +x Hearthstats.AppImage`.
+3. Lance-le.
+
+L'app cherche Hearthstone dans Lutris, Steam, Bottles, Heroic et Faugus. Si elle ne le trouve pas, elle te demande
+son dossier. Un souci ? Dis-moi ta distribution, ton bureau (GNOME, KDE…) et ton lanceur.
+
 ---
 
 ## ✨ Pendant la partie
 
+- **Choix du héros** : ta place moyenne au-dessus de chaque héros proposé, à partir de 5 parties. Survole un héros
+  pour voir la carte de son compagnon.
 - **Conseil sous chaque carte** : ton taux de victoire avec chaque serviteur proposé par Bob, **à ce tour**,
   avec le nombre de combats. Survole une carte pour voir le détail. En dessous de 5 combats, aucun taux n'est
   affiché. L'app décrit tes résultats, elle ne te dit pas quoi acheter.
@@ -45,12 +60,12 @@ Chaque bloc s'allume ou s'éteint, dans les Réglages ou depuis la barre affich�
 
 ## 📊 Entre les parties
 
-- **Statistiques par carte**, tour par tour, et **bilan par héros** : place moyenne et part de tops. À filtrer
-  par saison et par patch.
+- **Statistiques par carte** : serviteurs et compagnons tour par tour, sorts que tu achètes, cartes chronodistordues
+  proposées et prises. À filtrer par saison et par patch.
+- **Bilan par héros** : place moyenne et part de tops.
 - **Historique** : héros, coéquipier, classement, plateaux, résultat de chaque combat.
 - **Rejeu des combats**, coup par coup, tant que Hearthstone garde le journal de la partie (quelques jours).
   Sauvegarde un combat pour pouvoir le revoir ensuite.
-- **Marquage des cartes** : favorite, à tester, à éviter.
 - **Six thèmes** : Atelier gobelin, Horde, Alliance, Rêve d'émeraude, Clair et Sombre.
 - **Cartes à jour** : l'app récupère les nouvelles cartes à son démarrage.
 
@@ -64,16 +79,20 @@ Chaque bloc s'allume ou s'éteint, dans les Réglages ou depuis la barre affich�
 
 ## 🖥️ Prérequis
 
-- **Windows 10 ou 11**, et **Hearthstone** installé.
-- **Hearthstone en plein écran** pour le conseil, l'elo et les compteurs de bonus. En mode fenêtré, l'app ne sait
-  pas où sont les cartes et n'affiche pas ces blocs. L'elo demande aussi un écran 16:9 ou plus large.
+- **Windows 10 ou 11**, ou **Linux** à partir de la version 0.9.0 (Ubuntu 22.04 ou plus récent, ou équivalent).
+- **Hearthstone** installé. À partir de la 0.9.0, l'app active elle-même le journal du jeu : si elle te le demande,
+  relance Hearthstone une fois.
+- **Hearthstone en plein écran** pour le choix du héros, le conseil, l'elo et les compteurs de bonus. En mode
+  fenêtré, l'app ne sait pas où sont les cartes et n'affiche pas ces blocs. L'elo demande aussi un écran 16:9 ou plus large.
 
 ---
 
 ## 🔒 Confidentialité
 
-- Ton historique et tes statistiques sont dans `%AppData%/Hearthstats`, sur ton PC. Ils y restent après une mise
-  à jour.
+- Ton historique et tes statistiques sont sur ton PC, dans `%AppData%/Hearthstats` (Windows) ou
+  `~/.config/Hearthstats` (Linux). Ils y restent après une mise à jour.
+- À partir de la 0.9.0, l'app complète deux fichiers de réglages de Hearthstone, `log.config` et `client.config`,
+  pour activer le journal. Elle garde une copie des originaux à côté.
 - **Aucun compte, aucune télémétrie.** L'app n'envoie ni tes parties, ni ton pseudo, ni celui des autres joueurs.
 - Elle se connecte à Internet seulement pour télécharger :
   - les **cartes et leurs images** (HearthstoneJSON) ;
@@ -88,8 +107,8 @@ ce n'est pas fiable. Pour aider, tu peux enregistrer le bilan dans les Réglages
 aucun pseudo, et rien ne part sans toi.
 
 ### ⚠️ Option « Tribus dès le début »
-Cette option est **éteinte par défaut**. Elle affiche les 5 tribus dès le tour 1, en lisant leur liste dans la
-mémoire de Hearthstone. Elle ne modifie rien dans le jeu et n'envoie rien.
+Cette option existe sous **Windows seulement** et elle est **éteinte par défaut**. Elle affiche les 5 tribus
+dès le tour 1, en lisant leur liste dans la mémoire de Hearthstone. Elle ne modifie rien dans le jeu et n'envoie rien.
 
 **Le contrat de Blizzard interdit ce type de lecture : ton compte pourrait être sanctionné.** À toi de choisir. Un
 antivirus peut aussi réagir. Sans cette option, l'app se contente du journal écrit par le jeu.
@@ -105,7 +124,7 @@ L'app vérifie à son démarrage s'il existe une nouvelle version. Si oui, un ba
 
 ## ℹ️ À propos
 
-Le **code source est privé** : ce dépôt ne contient que les installeurs et les notes de version.
+Le **code source est privé** : ce dépôt ne contient que les fichiers à télécharger et les notes de version.
 
 Hearthstats est un projet indépendant, sans lien avec Blizzard Entertainment. Hearthstone® est une marque de
 Blizzard Entertainment, Inc.
