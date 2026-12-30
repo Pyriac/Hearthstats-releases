@@ -41,7 +41,7 @@ son dossier. Un souci ? Dis-moi ta distribution, ton bureau (GNOME, KDE…) et t
 
 ---
 
-## ✨ Pendant la partie
+## Pendant la partie
 
 - **Choix du héros** : ta place moyenne au-dessus de chaque héros proposé, à partir de 5 parties. Survole un héros
   pour voir la carte de son compagnon.
@@ -58,7 +58,7 @@ son dossier. Un souci ? Dis-moi ta distribution, ton bureau (GNOME, KDE…) et t
 
 Chaque bloc s'allume ou s'éteint, dans les Réglages ou depuis la barre affichée en jeu.
 
-## 📊 Entre les parties
+## Entre les parties
 
 - **Statistiques par carte** : serviteurs et compagnons tour par tour, sorts que tu achètes, cartes chronodistordues
   proposées et prises. À filtrer par saison et par patch.
@@ -87,7 +87,7 @@ Chaque bloc s'allume ou s'éteint, dans les Réglages ou depuis la barre affich�
 
 ---
 
-## 🔒 Confidentialité
+## Confidentialité
 
 - Ton historique et tes statistiques sont sur ton PC, dans `%AppData%/Hearthstats` (Windows) ou
   `~/.config/Hearthstats` (Linux). Ils y restent après une mise à jour.
@@ -115,14 +115,14 @@ antivirus peut aussi réagir. Sans cette option, l'app se contente du journal é
 
 ---
 
-## 🔄 Mises à jour
+## Mises à jour
 
 L'app vérifie à son démarrage s'il existe une nouvelle version. Si oui, un bandeau te propose de la
 **télécharger**, puis de **redémarrer** pour l'installer.
 
 ---
 
-## ℹ️ À propos
+## À propos
 
 Le **code source est privé** : ce dépôt ne contient que les fichiers à télécharger et les notes de version.
 
